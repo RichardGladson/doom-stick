@@ -27,33 +27,7 @@ extern U8G2_SSD1306_128X64_NONAME_F_HW_I2C u8g2;
 // ---------------------------------------------------------------------------
 // Device types & presets
 // ---------------------------------------------------------------------------
-enum SuperDeviceType {
-  DEV_FLIPPER = 0,
-  DEV_PINEAPPLE,
-  DEV_PWNAGOTCHI,
-  DEV_NYANBOX,
-  DEV_AXON,
-  DEV_MESHTASTIC,
-  DEV_MESHCORE,
-  DEV_SKIMMER,
-  DEV_AIRTAG,
-  DEV_SMARTTAG,
-  DEV_TILE,
-  DEV_RAYBAN,
-  DEV_DRONE,
-  DEV_FLOCK,
-  // --- Phase 2 additions ---
-  DEV_CAMERA,    // general consumer/commercial cameras (Wyze, Hikvision, Axis, Arlo, Blink, etc.)
-  DEV_RING,      // Ring LLC specifically -- SquatchWatch splits this from generic CAMERA; kept separate per that precedent
-  DEV_ALPR,      // automated license-plate readers (Motorola Solutions/Vigilant, Genetec AutoVu)
-  DEV_RAVEN,     // gunshot-detection sensors (ShotSpotter/SoundThinking)
-  // --- Phase 3+ addition ---
-  DEV_FMDN,      // Google Find Hub + Chipolo -- both participate in Google's
-                 // Find My Device Network rather than running separate
-                 // ecosystems, so one type per SquatchWatch-CYD's own
-                 // GOOGLE_TAG modeling (user decision: single type, not split)
-  DEV_TYPE_COUNT
-};
+// SuperDeviceType enum lives in superscanner.h (shared with signatures.h)
 
 // NOTE: DEV_TYPE_COUNT is now 19. presetMasks/activeMask below were widened
 // from uint16_t to uint32_t in Phase 2 to accommodate 18 types; still fits
